@@ -1,4 +1,4 @@
-[![DSH J-Link 会话选择器 · 本机 USB 与局域网直连](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@v1.1.1/artwork/cover.jpg)](artwork/cover.jpg)
+[![DSH J-Link 会话选择器 · 本机 USB 与局域网直连](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@aae41d74155bdfa94c4d9960b19a05e34c649498/artwork/cover.jpg)](artwork/cover.jpg)
 
 <p align="center">
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="DeepSeek Harness Web" src="https://img.shields.io/badge/DSH-Web-4D6BFE?style=flat-square"></a>
