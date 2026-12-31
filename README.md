@@ -1,4 +1,4 @@
-![DSH J-Link 会话选择器 · 本机 USB 与局域网直连](artwork/cover.jpg)
+[![DSH J-Link 会话选择器 · 本机 USB 与局域网直连](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@v1.1.1/artwork/cover.jpg)](artwork/cover.jpg)
 
 <p align="center">
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="DeepSeek Harness Web" src="https://img.shields.io/badge/DSH-Web-4D6BFE?style=flat-square"></a>
@@ -16,7 +16,7 @@
 
 **名称按序列号共享，选择按会话保存。** 选中后，插件把对应的 USB 序列号或局域网地址提示给 AI。选择本身不会连接、复位或烧录目标板，也不会独占探针。
 
-![操作示意：从本机 USB 和局域网探针中，按序列号选择传感器板。图中设备与地址均为示例。](artwork/guide-zh.png)
+[![操作示意：从本机 USB 和局域网探针中，按序列号选择传感器板。图中设备与地址均为示例。](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@v1.1.1/artwork/guide-zh.png)](artwork/guide-zh.png)
 
 ## 安装插件
 

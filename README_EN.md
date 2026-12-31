@@ -1,4 +1,4 @@
-![DSH J-Link Session Selector · Local USB and direct LAN](artwork/cover.jpg)
+[![DSH J-Link Session Selector · Local USB and direct LAN](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@v1.1.1/artwork/cover.jpg)](artwork/cover.jpg)
 
 <p align="center">
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="DeepSeek Harness Web" src="https://img.shields.io/badge/DSH-Web-4D6BFE?style=flat-square"></a>
@@ -16,7 +16,7 @@ One J-Link is wired to your motor bench. Another is on the sensor board across t
 
 **Names follow the serial. Selections stay with the session.** The plugin gives the AI the relevant USB serial or direct LAN endpoint. Selecting a probe does not attach, reset, flash, or reserve hardware.
 
-![Illustration with fictional data: a local USB probe and a sensor board selected over the LAN.](artwork/guide-en.png)
+[![Illustration with fictional data: a local USB probe and a sensor board selected over the LAN.](https://cdn.jsdelivr.net/gh/Mvyvn/dsh-jlink@v1.1.1/artwork/guide-en.png)](artwork/guide-en.png)
 
 ## Install
 
