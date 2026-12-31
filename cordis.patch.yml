@@ -1,0 +1,3 @@
+- insert:
+    - id: local-jlink-selector
+      name: '@mvyvn/dsh-jlink'

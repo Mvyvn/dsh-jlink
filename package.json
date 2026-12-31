@@ -1,0 +1,33 @@
+{
+  "name": "@mvyvn/dsh-jlink",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Choose a J-Link per DeepSeek Harness session, over local USB or a direct LAN connection to Windows.",
+  "author": "Mvyvn (https://github.com/Mvyvn)",
+  "homepage": "https://github.com/Mvyvn/dsh-jlink#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Mvyvn/dsh-jlink.git" },
+  "bugs": { "url": "https://github.com/Mvyvn/dsh-jlink/issues" },
+  "keywords": ["deepseek-harness", "dsh-plugin", "jlink", "embedded", "debug-probe"],
+  "type": "module",
+  "engines": { "dsh": "^0.3.0-rc.3" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js", "probes.js", "activity.js", "lan.js", "transport.js", "client.js",
+    "cordis.patch.yml", "locale/*.json", "icon.svg", "docs"
+  ],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-locale"]
+    }
+  }
+}

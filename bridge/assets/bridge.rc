@@ -1,0 +1,30 @@
+LANGUAGE 9, 1
+1 ICON "bridge.ico"
+1 24 "bridge.manifest"
+
+1 VERSIONINFO
+ FILEVERSION 0,1,1,0
+ PRODUCTVERSION 0,1,1,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "J-Link Bridge\0"
+            VALUE "FileVersion", "0.1.1\0"
+            VALUE "InternalName", "jlink-bridge\0"
+            VALUE "OriginalFilename", "jlink-bridge.exe\0"
+            VALUE "ProductName", "J-Link Bridge\0"
+            VALUE "ProductVersion", "0.1.1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

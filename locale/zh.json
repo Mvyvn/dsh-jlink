@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "J-Link 会话选择器",
+    "description": "在会话输入框下方点 J-Link，按序列号选择 Linux 本机 USB 探针，或通过“电脑与线路”配对同一私网内的 Windows Bridge。名称跨会话同步，选择按会话保存。序列号和选中的局域网端点会提供给 AI。仅提示，不独占、复位或烧录目标。共享前请将 Windows 数据端口限制为仅 DSH 主机可访问；不使用公网中继。禁用插件会断开客户端并保留记录。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

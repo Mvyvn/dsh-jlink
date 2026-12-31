@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="probe-shell" x1="8" y1="7" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41B7BE"/>
+      <stop offset="1" stop-color="#3568CC"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#probe-shell)" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2">
+    <path d="M13 10V5.5h10V10M13 26v4m5-4v4m5-4v4"/>
+    <rect x="8" y="10" width="20" height="16" rx="4" fill="url(#probe-shell)" fill-opacity=".16"/>
+    <path d="M12.5 20h3l2.5-5 2.5 5h3"/>
+  </g>
+</svg>

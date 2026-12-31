@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "J-Link session selector",
+    "description": "Choose a J-Link below the composer on a Linux host, or pair Windows Bridge via Computers & routes on the same private subnet. Names sync by serial; selections are per session. The AI receives the serial and selected LAN endpoint as guidance, not a lock. Selecting does not reset or flash a board. Restrict Windows data ports to the DSH host before sharing. No public relay. Disabling disconnects clients but retains records.",
+    "detail": "docs/DETAIL.md"
+  }
+}
